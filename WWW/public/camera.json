@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Canon EOS R5",
+    "description": "Professional mirrorless camera with 8K video and 45MP sensor.",
+    "currentBidPrice": "$2,850",
+    "timeLeft": "2d 5h",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co/Fk9XKVrb/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Nikon Z6 II",
+    "description": "Versatile full-frame mirrorless camera for photos and videos.",
+    "currentBidPrice": "$1,600",
+    "timeLeft": "1d 8h",
+    "bidsCount": 7,
+    "image": "https://i.ibb.co/pGV7Qvz/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Sony Alpha a6400",
+    "description": "Compact APS-C camera with fast autofocus and 4K video.",
+    "currentBidPrice": "$950",
+    "timeLeft": "6h 30m",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co/4gFBJxqr/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Fujifilm X-T30 II",
+    "description": "Retro-style camera with great image quality and film simulations.",
+    "currentBidPrice": "$780",
+    "timeLeft": "3d 12h",
+    "bidsCount": 5,
+    "image": "https://i.ibb.co/v4qFWx87/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Panasonic Lumix GH6",
+    "description": "Video-centric camera with ProRes support and 5.7K recording.",
+    "currentBidPrice": "$1,350",
+    "timeLeft": "4h 50m",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co/m5wnkwxd/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Olympus OM-D E-M10 Mark IV",
+    "description": "Lightweight mirrorless with in-body stabilization and flip screen.",
+    "currentBidPrice": "$640",
+    "timeLeft": "12h 10m",
+    "bidsCount": 3,
+    "image": "https://i.ibb.co/wNmzLqLN/Bid6-min.png"
+  }
+]
